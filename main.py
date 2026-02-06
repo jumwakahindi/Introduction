@@ -18,9 +18,9 @@ def chatbot():
         #respond to the user input
         #Greetings
         if "hi" in cleaned_input or "hey" in cleaned_input:
-            print("chatbot:Hey! How ca i help you?")  
+            print("chatbot:Hey! How can i help you?")  
         #ask about bot
-        elif "favorite color" in cleaned_input:
+        elif "color" in cleaned_input:
             print("chatbot:My favorite color is purple") 
         #name
         elif "name" in cleaned_input:
